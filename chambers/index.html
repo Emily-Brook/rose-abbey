@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#eeeadf"><title>室内探访 · 玫瑰的名字</title><link rel="stylesheet" href="rooms.css"></head><body>
+<header><a id="back" href="../abbey/">‹　修道院</a><div id="sectionTitle">室内探访</div><button id="change">切换地点　⌄</button></header>
+<main><div id="view" tabindex="0" aria-label="可步行探索的三维室内空间"></div>
+<div id="plate"><small id="region"></small><h1 id="title"></h1></div>
+<div id="action"><button id="inspect" hidden></button></div>
+<div id="tools"><button id="journal">观察手记</button><a id="through"></a></div>
+<div id="joy" aria-label="移动摇杆"><i></i></div><span id="hint">左侧摇杆移动 · 拖动画面环视</span>
+<p id="status" role="status">正在走进修道院…</p></main>
+<dialog id="select"><div class="head"><h2>前往何处？</h2><button class="close" aria-label="关闭">×</button></div><nav id="routes"></nav></dialog>
+<dialog id="notes"><div class="head"><small id="noteTag"></small><button class="close" aria-label="关闭">×</button></div><h2 id="noteTitle"></h2><div id="noteBody"></div><div id="noteFoot"></div></dialog>
+<script src="../three.min.js"></script><script src="../software.js"></script><script src="choices.js"></script><script src="scribes.js"></script><script src="sacred.js"></script><script src="workrooms.js"></script><script src="walk.js"></script></body></html>
